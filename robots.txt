@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://karat-fahrzeugreinigung.de/sitemap.xml

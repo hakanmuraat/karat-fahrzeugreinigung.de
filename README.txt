@@ -1,21 +1,12 @@
-KARAT WEBSITE – ERSTE VERSION
+KARAT WEBSITE – VERSION 2
 
-1) Lokal ansehen:
-   index.html doppelklicken.
+Änderungen:
+- Impressum mit aktuellen Unternehmensdaten ergänzt
+- Datenschutzerklärung auf GitHub Pages, Zoho Mail, WhatsApp und Social-Links angepasst
+- Hinweis zum Leistungsstart 01.02.2027 ergänzt
+- robots.txt und sitemap.xml ergänzt
 
-2) Vor Veröffentlichung unbedingt ergänzen:
-   - impressum.html: vollständige Geschäftsanschrift + ggf. weitere Pflichtangaben
-   - datenschutz.html: Hosting-Anbieter und endgültige Datenschutzhinweise
-
-3) Hosting:
-   Die Seite ist statisch und kann kostenlos z.B. über GitHub Pages oder Cloudflare Pages gehostet werden.
-
-4) Domain:
-   karat-fahrzeugreinigung.de kann als öffentliche Webadresse verwendet werden.
-   Zoho-Mail kann parallel bestehen bleiben. MX/SPF/DKIM nicht löschen.
-
-5) Kontaktangaben aktuell:
-   Telefon/WhatsApp: +49 176 43686851
-   E-Mail: info@karat-fahrzeugreinigung.de
-   Instagram: @karat.autopflege
-   TikTok: @karat.autopflege
+Wichtig:
+- Bei späterer Einbindung von Analytics, Kontaktformular, Google Maps, Buchungssystemen, externen Fonts oder anderen Drittanbietern Datenschutz erneut prüfen.
+- Falls eine USt-IdNr./W-IdNr. oder Registereintragung hinzukommt, Impressum aktualisieren.
+- Nach GitHub Pages Deployment Enforce HTTPS aktivieren.
