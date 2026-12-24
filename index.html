@@ -1,166 +1,204 @@
 <!doctype html>
 <html lang="de">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>KARAT Autopflege Augsburg | Fahrzeugpflege ohne Aufwand</title>
-  <meta name="description" content="KARAT Autopflege in Augsburg: Innen- und Außenreinigung mit Abhol- und Rückbringservice. Fahrzeugpflege ohne Aufwand." />
-  <meta name="theme-color" content="#0799b3" />
-  <link rel="icon" href="assets/logo.webp" />
-  <link rel="stylesheet" href="styles.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KARAT | Mobile Autoaufbereitung in Augsburg</title>
+  <meta name="description" content="KARAT – mobile Innen- und Außenreinigung direkt bei dir vor Ort in Augsburg und Umgebung. Fahrzeugpflege ohne Aufwand. Wunsch­termin online anfragen.">
+  <meta name="theme-color" content="#141516">
+  <link rel="icon" href="assets/karat-logo.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-  <header class="topbar" id="top">
+  <a class="skip" href="#main">Zum Inhalt</a>
+  <header class="topbar">
     <div class="container nav">
-      <a class="brand" href="#top" aria-label="KARAT Startseite">
-        <img src="assets/logo.webp" alt="KARAT Autopflege Logo" />
-        <span>KARAT <small>Autopflege Augsburg</small></span>
+      <a class="brand" href="#" aria-label="KARAT Startseite">
+        <span class="brand-word"><span class="brand-ka">KA</span>RAT</span>
+        <span class="brand-sub">MOBILE AUTOAUFBEREITUNG</span>
       </a>
-      <button class="menu-toggle" aria-label="Menü öffnen" aria-expanded="false">☰</button>
-      <nav class="menu" aria-label="Hauptnavigation">
-        <a href="#ablauf">Ablauf</a>
-        <a href="#leistungen">Leistungen</a>
-        <a href="#pakete">Pakete</a>
-        <a href="#kontakt">Kontakt</a>
-        <a class="nav-cta" href="https://wa.me/4917643686851?text=Hallo%20KARAT%2C%20ich%20m%C3%B6chte%20einen%20Termin%20f%C3%BCr%20eine%20Fahrzeugreinigung%20anfragen." target="_blank" rel="noopener">Termin anfragen</a>
+      <button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false" aria-label="Menü öffnen"><span></span><span></span><span></span></button>
+      <nav class="menu" id="main-nav" aria-label="Hauptnavigation">
+        <a href="#leistungen">Leistungen</a><a href="#ablauf">Ablauf</a><a href="#ueber-uns">Über uns</a><a href="#kontakt">Kontakt</a>
+        <a class="button button-primary nav-cta" href="#termin">Termin anfragen <span aria-hidden="true">→</span></a>
       </nav>
     </div>
   </header>
 
-  <main>
-    <section class="hero">
-      <div class="container hero-grid">
-        <div class="hero-copy reveal">
-          <span class="eyebrow">Autopflege in Augsburg & Umgebung</span>
-          <div class="launch-note">Leistungsstart: 01.02.2027</div>
-          <h1>Fahrzeugpflege<br><span>ohne Aufwand.</span></h1>
-          <p>Wir reinigen dein Fahrzeug gründlich innen und außen – auf Wunsch inklusive Abholung und Rückgabe. Du gibst den Schlüssel ab und bekommst dein sauberes Auto zurück.</p>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero-picture" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">MOBILE AUTOAUFBEREITUNG · AUGSBURG</p>
+          <h1 id="hero-heading">Fahrzeugpflege<br><span>ohne Aufwand.</span></h1>
+          <p class="hero-description">Gründliche Innen- und Außenreinigung direkt bei dir vor Ort. Wir kommen zu deinem Fahrzeug – du kannst dich um deinen Alltag kümmern.</p>
           <div class="hero-actions">
-            <a class="btn primary" href="https://wa.me/4917643686851?text=Hallo%20KARAT%2C%20ich%20m%C3%B6chte%20einen%20Termin%20f%C3%BCr%20eine%20Fahrzeugreinigung%20anfragen." target="_blank" rel="noopener">Termin per WhatsApp</a>
-            <a class="btn secondary" href="#pakete">Pakete ansehen</a>
+            <a class="button button-primary" href="#termin">Termin anfragen <span aria-hidden="true">→</span></a>
+            <a class="button button-outline" href="#leistungen">Unsere Leistungen</a>
           </div>
-          <div class="trust-row">
-            <span>✓ Innen & außen</span>
-            <span>✓ Abholservice</span>
-            <span>✓ Augsburg & Umgebung</span>
+          <p class="launch"><span aria-hidden="true"></span> Service-Start: 01. Februar 2027</p>
+        </div>
+        <div class="hero-benefits">
+          <div><i class="feature-mark" aria-hidden="true">✓</i><span>Direkt bei dir<br>vor Ort</span></div>
+          <div><i class="feature-mark" aria-hidden="true">✓</i><span>Innen &amp;<br>außen</span></div>
+          <div><i class="feature-mark" aria-hidden="true">✓</i><span>Sorgfältige<br>Handarbeit</span></div>
+          <div><i class="feature-mark" aria-hidden="true">✓</i><span>Augsburg &amp;<br>Umgebung</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services" id="leistungen">
+      <div class="container">
+        <div class="section-heading centered">
+          <p class="eyebrow">UNSERE LEISTUNGEN</p>
+          <h2>Rundum gepflegt.</h2>
+          <p>Vom Alltagsauto bis zum stark verschmutzten Fahrzeug: Wir stimmen den Reinigungsumfang individuell mit dir ab.</p>
+        </div>
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-heading"><span class="service-type">INNEN</span><h3>Innenraumreinigung</h3></div>
+            <p>Ein sauberer Innenraum, bis ins Detail.</p>
+            <ul class="check-list">
+              <li>Gründliches Aussaugen, Fußmatten und Kofferraum</li>
+              <li>Cockpit, Kunststoffoberflächen und Einstiegsbereiche</li>
+              <li>Scheiben und Spiegel</li>
+              <li>Polster- und Teppichreinigung, Nassreinigung nach Bedarf</li>
+              <li>Tierhaar- und Fleckenentfernung nach Absprache</li>
+            </ul>
+          </article>
+          <article class="service-card">
+            <div class="service-heading"><span class="service-type">AUSSEN</span><h3>Außenreinigung</h3></div>
+            <p>Schonende Pflege für Lack, Felgen und Details.</p>
+            <ul class="check-list">
+              <li>Felgen- und Reifenreinigung</li>
+              <li>Vorwäsche und Entfernung grober Verschmutzungen</li>
+              <li>Schonende Handwäsche</li>
+              <li>Scheiben und äußere Details</li>
+              <li>Handtrocknung, Glanz-Finish und Wachs nach Absprache</li>
+            </ul>
+          </article>
+        </div>
+        <p class="services-note">Der Umfang richtet sich nach Fahrzeuggröße, Zustand und gewünschter Reinigung. Du erhältst vor dem Termin eine individuelle Einschätzung.</p>
+      </div>
+    </section>
+
+    <section class="section process" id="ablauf">
+      <div class="container">
+        <div class="section-heading centered">
+          <p class="eyebrow">SO EINFACH GEHT'S</p>
+          <h2>In drei Schritten zum sauberen Auto.</h2>
+        </div>
+        <ol class="steps">
+          <li><span class="step-number">1</span><h3>Termin anfragen</h3><p>Wähle deinen Wunschtermin oder schreib uns direkt per WhatsApp.</p></li>
+          <li><span class="step-number">2</span><h3>Vor Ort vorbereiten</h3><p>Wir stimmen Umfang und einen geeigneten, zulässigen Stellplatz mit dir ab.</p></li>
+          <li><span class="step-number">3</span><h3>Entspannt zurücklehnen</h3><p>Wir bringen unsere Ausrüstung mit und reinigen dein Fahrzeug direkt bei dir.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section about" id="ueber-uns">
+      <div class="container about-grid">
+        <div class="about-brand"><img src="assets/karat-logo.png" alt="KARAT – Mobile Autoaufbereitung" width="320" height="320" loading="lazy"></div>
+        <div>
+          <p class="eyebrow">ÜBER KARAT</p>
+          <h2>Sauberkeit, die zu deinem Alltag passt.</h2>
+          <p>KARAT steht für unkomplizierte, sorgfältige Fahrzeugpflege in Augsburg und Umgebung. Wir kommen zu dir, statt dass du deinen Tag nach einer Autowäsche richten musst.</p>
+          <p>Ob Kleinwagen, Standardwagen, SUV oder größeres Fahrzeug – wir nehmen uns die Zeit, die dein Fahrzeug braucht. Den genauen Reinigungsumfang und die Bedingungen am Einsatzort besprechen wir vorab mit dir.</p>
+          <a class="text-link" href="#termin">Wunschtermin anfragen <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section booking" id="termin">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">TERMINVEREINBARUNG</p>
+          <h2>Wann passt es dir?</h2>
+          <p>Frag einen Termin ganz unkompliziert an. Wir bestätigen dir persönlich, ob dein Wunschzeitpunkt und Einsatzort möglich sind.</p>
+        </div>
+        <div class="booking-layout">
+          <div class="booking-card">
+            <div class="booking-head"><div><h3>Wunschtermin auswählen</h3><p>Wähle zuerst ein Datum, dann eine Uhrzeit.</p></div></div>
+            <div class="calendar">
+              <div class="calendar-header">
+                <button class="calendar-arrow" id="prev-month" type="button" aria-label="Vorheriger Monat">‹</button>
+                <h4 id="month-label" aria-live="polite"></h4>
+                <button class="calendar-arrow" id="next-month" type="button" aria-label="Nächster Monat">›</button>
+              </div>
+              <table class="calendar-table" aria-label="Kalender zur Auswahl eines Wunschtermins">
+                <thead><tr><th scope="col">Mo</th><th scope="col">Di</th><th scope="col">Mi</th><th scope="col">Do</th><th scope="col">Fr</th><th scope="col">Sa</th><th scope="col">So</th></tr></thead>
+                <tbody id="calendar-days"></tbody>
+              </table>
+              <div class="calendar-caption"><span><i class="legend-dot"></i> Auswählbarer Tag</span><span>Termine ab 01.02.2027</span></div>
+            </div>
+            <div class="time-section">
+              <h4 id="selected-date-label">Wunschdatum auswählen</h4>
+              <div class="times" id="time-slots" role="group" aria-label="Wunschuhrzeit auswählen"></div>
+              <p class="subtle">Die Uhrzeiten sind Vorschläge, keine live verfügbaren Termine.</p>
+            </div>
+            <form id="request-form">
+              <div class="form-grid">
+                <label>Name <span>*</span><input id="customer-name" name="name" autocomplete="name" required maxlength="100" placeholder="Vor- und Nachname"></label>
+                <label>Fahrzeugtyp <span>*</span><select id="car-type" name="vehicle" required>
+                  <option value="" selected disabled>Bitte auswählen</option><option>Kleinwagen</option><option>Standardwagen</option><option>SUV</option><option>Transporter / Van / Pickup</option><option>Sonstiges</option></select></label>
+                <label>Ort / PLZ <span>*</span><input id="customer-town" name="town" autocomplete="address-level2" required maxlength="100" placeholder="z. B. 86150 Augsburg"></label>
+                <label>Gewünschte Reinigung <span>*</span><select id="service" name="service" required>
+                  <option value="" selected disabled>Bitte auswählen</option><option>Innenreinigung</option><option>Außenreinigung</option><option>Innen- und Außenreinigung</option><option>Individuell / noch offen</option></select></label>
+                <label class="full">Weitere Angaben <span class="optional">(optional)</span><textarea id="notes" name="notes" maxlength="700" rows="3" placeholder="Fahrzeugmodell, Verschmutzung, Besonderheiten …"></textarea></label>
+              </div>
+              <div class="selection-summary" id="selection-summary" aria-live="polite">Noch kein Wunschdatum und keine Uhrzeit gewählt.</div>
+              <p class="form-message" id="form-message" role="status"></p>
+              <div class="form-actions">
+                <button type="submit" class="button button-primary" name="channel" value="email">Per E-Mail anfragen <span aria-hidden="true">→</span></button>
+                <button type="submit" class="button button-outline" name="channel" value="whatsapp">Per WhatsApp anfragen</button>
+              </div>
+              <p class="subtle privacy-note">KARAT erhält deine Angaben erst, wenn du die Nachricht versendest. Beim Öffnen werden die Angaben an dein E-Mail-Programm oder an WhatsApp übergeben. <a href="datenschutz.html">Datenschutz</a>.</p>
+              <noscript><p>Für die Kalenderauswahl ist JavaScript erforderlich. Du kannst uns alternativ direkt per WhatsApp oder E-Mail kontaktieren.</p></noscript>
+            </form>
           </div>
-        </div>
-        <div class="hero-visual reveal delay-1">
-          <img src="assets/augsburg-car.webp" alt="Sauberes Fahrzeug vor Augsburger Stadtkulisse" />
-          <div class="floating-card"><strong>KARAT</strong><span>Sauber zurück.</span></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="ablauf">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">Einfacher Ablauf</span>
-          <h2>Autopflege, die in deinen Alltag passt.</h2>
-          <p>Kein unnötiger Zeitaufwand: Anfrage stellen, Fahrzeug übergeben und sauber zurückbekommen.</p>
-        </div>
-        <div class="steps">
-          <article class="step reveal"><span>01</span><h3>Termin anfragen</h3><p>Schick uns Fahrzeugtyp, gewünschten Umfang und deinen Standort in Augsburg oder Umgebung.</p></article>
-          <article class="step reveal delay-1"><span>02</span><h3>Fahrzeug übergeben</h3><p>Nach Vereinbarung holen wir dein Fahrzeug ab oder übernehmen es am vereinbarten Ort.</p></article>
-          <article class="step reveal delay-2"><span>03</span><h3>Sauber zurück</h3><p>Nach der Reinigung bringen wir dein Fahrzeug zurück – gepflegt, kontrolliert und bereit für den Alltag.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section alt" id="leistungen">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">Leistungen</span>
-          <h2>Gründlich dort, wo es zählt.</h2>
-        </div>
-        <div class="service-grid">
-          <article class="service-card reveal">
-            <div class="icon">✦</div><h3>Innenreinigung</h3>
-            <ul><li>Saugen & Grobschmutz</li><li>Cockpit & Oberflächen</li><li>Scheiben & Spiegel</li><li>Polster, Teppiche & Fußmatten</li><li>Kofferraumreinigung</li></ul>
-          </article>
-          <article class="service-card reveal delay-1">
-            <div class="icon">◒</div><h3>Außenreinigung</h3>
-            <ul><li>Vor- & Handwäsche</li><li>Felgen- & Reifenreinigung</li><li>Insekten- & Flugrostentfernung</li><li>Einstiegsbereiche</li><li>Trocknung & Finish</li></ul>
-          </article>
-          <article class="service-card reveal delay-2">
-            <div class="icon">↻</div><h3>Komfortservice</h3>
-            <ul><li>Abhol- & Rückbringservice</li><li>Flexible Terminabstimmung</li><li>Fotodokumentation auf Wunsch</li><li>Zusatzleistungen nach Zustand</li><li>Augsburg & Umgebung</li></ul>
-          </article>
+          <aside class="booking-aside">
+            <div class="direct-card">
+              <div class="direct-mark" aria-hidden="true">↗</div>
+              <h3>Lieber direkt schreiben?</h3>
+              <p>Schick uns unkompliziert eine WhatsApp-Nachricht. Gemeinsam finden wir einen passenden Termin.</p>
+              <a class="button button-primary wide" href="https://wa.me/4917643686851?text=Hallo%20KARAT%2C%20ich%20m%C3%B6chte%20einen%20Termin%20f%C3%BCr%20eine%20Fahrzeugreinigung%20anfragen." target="_blank" rel="noopener noreferrer">WhatsApp öffnen <span aria-hidden="true">↗</span></a>
+              <a class="muted-link" href="tel:+4917643686851">+49 176 43686851</a>
+            </div>
+            <div class="info-card">
+              <p class="eyebrow">GUT ZU WISSEN</p>
+              <h3>Kein fester Termin ohne Bestätigung.</h3>
+              <p>Wir prüfen deine Anfrage, besprechen den Aufwand und bestätigen den Termin anschließend persönlich.</p>
+              <div class="aside-divider"></div>
+              <h3>Was du vor Ort brauchst</h3>
+              <p>Einen für die Reinigung geeigneten und zulässigen Stellplatz mit ausreichend Platz um das Fahrzeug. Die Voraussetzungen klären wir vorab.</p>
+              <div class="aside-divider"></div>
+              <h3>Ab 01.02.2027</h3>
+              <p>Wunschtermine für unseren Start in Augsburg und Umgebung kannst du bereits anfragen.</p>
+            </div>
+          </aside>
         </div>
       </div>
     </section>
 
-    <section class="section" id="pakete">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">Pakete</span>
-          <h2>Von sauber bis intensiv gepflegt.</h2>
-          <p>Der endgültige Preis richtet sich nach Fahrzeuggröße, Zustand und gewünschtem Umfang. Du bekommst vorab eine klare Einschätzung.</p>
-        </div>
-        <div class="packages">
-          <article class="package reveal">
-            <span class="package-label">STANDARD</span><h3>Alltagspflege</h3><p>Für normal verschmutzte Fahrzeuge.</p>
-            <ul><li>Außenreinigung</li><li>Felgenreinigung</li><li>Aussaugen</li><li>Oberflächen & Cockpit</li><li>Scheiben & Spiegel</li></ul>
-            <div class="price">Preis auf Anfrage</div><a href="#kontakt" class="text-link">Anfragen →</a>
-          </article>
-          <article class="package featured reveal delay-1">
-            <span class="package-label">INTENSIV</span><h3>Tiefenreinigung</h3><p>Für stärkere Verschmutzung und mehr Tiefe.</p>
-            <ul><li>Alles aus Standard</li><li>Nass-/Polsterreinigung</li><li>Fußmatten & Teppiche intensiv</li><li>Fleckenbehandlung</li><li>Geruchsneutralisierung</li></ul>
-            <div class="price">Preis auf Anfrage</div><a href="#kontakt" class="text-link">Anfragen →</a>
-          </article>
-          <article class="package reveal delay-2">
-            <span class="package-label">PREMIUM</span><h3>Pflege & Schutz</h3><p>Für ein besonders gepflegtes Ergebnis.</p>
-            <ul><li>Alles aus Intensiv</li><li>Lederreinigung & -pflege</li><li>Wachs / Schutzfinish</li><li>Zusätzliche Detailarbeit</li><li>Individuelle Zusatzoptionen</li></ul>
-            <div class="price">Preis auf Anfrage</div><a href="#kontakt" class="text-link">Anfragen →</a>
-          </article>
-        </div>
-        <div class="addons reveal">
-          <strong>Zusatzleistungen:</strong> Tierhaarentfernung · starke Verschmutzung · intensive Fleckenbehandlung · Ozon/Geruch · Politur & Versiegelung nach Absprache
-        </div>
-      </div>
-    </section>
-
-    <section class="section dark">
-      <div class="container split">
-        <div class="reveal">
-          <span class="eyebrow">Warum KARAT?</span>
-          <h2>Sauberkeit ohne Umwege.</h2>
-          <p>KARAT verbindet gründliche Fahrzeugpflege mit einem einfachen Ablauf. Statt selbst Zeit für Anfahrt, Warten und Rückweg einzuplanen, kannst du den Service passend zu deinem Alltag organisieren.</p>
-        </div>
-        <div class="why-grid reveal delay-1">
-          <div><strong>Persönlich</strong><span>Direkte Abstimmung statt anonymer Massenabfertigung.</span></div>
-          <div><strong>Gründlich</strong><span>Auch stärkere Verschmutzung wird individuell eingeplant.</span></div>
-          <div><strong>Bequem</strong><span>Abholung und Rückgabe nach Vereinbarung.</span></div>
-          <div><strong>Regional</strong><span>Service in Augsburg und Umgebung.</span></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section contact" id="kontakt">
+    <section class="contact-section" id="kontakt">
       <div class="container contact-grid">
-        <div class="reveal">
-          <span class="eyebrow">Termin & Kontakt</span>
-          <h2>Wie können wir dein Fahrzeug sauber machen?</h2>
-          <p>Schick uns am besten Fahrzeugmodell, gewünschtes Paket, Standort und kurz den aktuellen Zustand. Wir melden uns mit einer Einschätzung.</p>
-        </div>
-        <div class="contact-card reveal delay-1">
-          <a class="contact-row" href="https://wa.me/4917643686851?text=Hallo%20KARAT%2C%20ich%20m%C3%B6chte%20einen%20Termin%20f%C3%BCr%20eine%20Fahrzeugreinigung%20anfragen." target="_blank" rel="noopener"><span>WhatsApp</span><strong>+49 176 43686851</strong></a>
-          <a class="contact-row" href="tel:+4917643686851"><span>Telefon</span><strong>+49 176 43686851</strong></a>
-          <a class="contact-row" href="mailto:info@karat-fahrzeugreinigung.de"><span>E-Mail</span><strong>info@karat-fahrzeugreinigung.de</strong></a>
-          <a class="contact-row" href="https://instagram.com/karat.autopflege" target="_blank" rel="noopener"><span>Instagram</span><strong>@karat.autopflege</strong></a>
+        <div><p class="eyebrow">KONTAKT</p><h2>Wir sind für dich da.</h2><p>Fragen zur Reinigung, zum Einsatzort oder zu deinem Fahrzeug? Schreib uns gerne.</p></div>
+        <div class="contact-links">
+          <a href="tel:+4917643686851"><span>Telefon &amp; WhatsApp</span><strong>+49 176 43686851</strong><span aria-hidden="true">↗</span></a>
+          <a href="mailto:info@karat-fahrzeugreinigung.de"><span>E-Mail</span><strong>info@karat-fahrzeugreinigung.de</strong><span aria-hidden="true">↗</span></a>
+          <a href="https://instagram.com/karat.autopflege" target="_blank" rel="noopener noreferrer"><span>Instagram</span><strong>@karat.autopflege</strong><span aria-hidden="true">↗</span></a>
         </div>
       </div>
     </section>
   </main>
-
   <footer>
     <div class="container footer-grid">
-      <div><strong>KARAT Autopflege Augsburg</strong><p>Fahrzeugpflege ohne Aufwand.</p></div>
-      <div><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></div>
-      <div><a href="https://instagram.com/karat.autopflege" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@karat.autopflege" target="_blank" rel="noopener">TikTok</a></div>
+      <div class="footer-brand"><img src="assets/karat-logo.png" width="65" height="65" alt="KARAT-Logo" loading="lazy"><div><strong>KARAT</strong><p>Mobile Autoaufbereitung · Augsburg</p></div></div>
+      <div class="footer-links"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="https://instagram.com/karat.autopflege" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://www.tiktok.com/@karat.autopflege" target="_blank" rel="noopener noreferrer">TikTok</a></div>
     </div>
-    <div class="container copyright">© <span id="year"></span> KARAT Autopflege Augsburg</div>
+    <div class="container copyright">© <span id="year">2026</span> KARAT · Fahrzeugpflege ohne Aufwand.</div>
   </footer>
-  <script src="script.js"></script>
 </body>
 </html>

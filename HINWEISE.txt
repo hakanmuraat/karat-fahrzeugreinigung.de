@@ -1,0 +1,19 @@
+KARAT Website – Design 2026-12-25
+=================================
+Upload in das bestehende GitHub-Repository:
+- Die Dateien index.html, styles.css, script.js, impressum.html und datenschutz.html ersetzen.
+- Den Inhalt von assets/ ergänzen (karat-logo.png und hero.webp).
+- Bestehende CNAME- und Domain-Einstellungen nicht ändern.
+- Keine Pakete und Preise hinterlegt.
+
+Terminanfrage:
+- Der Kalender ist ein Wunschterminkalender, keine verbindliche Online-Buchung.
+- E-Mail oder WhatsApp wird mit fertig formulierter Anfrage geöffnet; Kunde sendet diese selbst.
+- Anschließend Termin manuell bestätigen. Kein Server, keine Live-Verfügbarkeiten und kein Kundendaten-Speicher in der Website.
+- Die vorgeschlagenen Uhrzeiten (08, 10, 12, 14, 16, 18 Uhr) und Startdatum sind in script.js im CONFIG-Block editierbar. Alle Wochentage sind vorläufig als Wunschdatum auswählbar.
+- Für echte Verfügbarkeiten später einen synchronisierten Buchungsdienst bzw. Backend einrichten.
+- Telefonnummer und E-Mail sind die bereits auf der bestehenden Seite hinterlegten Werte.
+
+Vor Veröffentlichung:
+- Leistungen, Betriebsstartdatum, Kontakt- und rechtliche Angaben sowie Voraussetzungen am Einsatzort prüfen.
+- Datenschutztext wurde technisch ergänzt; rechtliche Prüfung bleibt erforderlich.
