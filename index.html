@@ -6,7 +6,8 @@
   <title>KARAT | Mobile Autoaufbereitung in Augsburg</title>
   <meta name="description" content="KARAT – mobile Innen- und Außenreinigung direkt bei dir vor Ort in Augsburg und Umgebung. Weitere Orte auf Anfrage. Fahrzeugpflege ohne Aufwand. Wunsch­termin online anfragen.">
   <meta name="theme-color" content="#141516">
-  <link rel="icon" href="assets/karat-logo.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/karat-favicon-v5.png">
+  <link rel="shortcut icon" href="favicon.ico?v=5">
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
 </head>
@@ -120,13 +121,13 @@
     <section class="section service-area" id="einsatzgebiet" aria-labelledby="area-heading">
       <div class="container area-grid">
         <figure class="area-map">
-          <img src="assets/einsatzgebiet-augsburg.png" alt="Karte mit den Grenzen von Stadt und Landkreis Augsburg als Haupteinsatzgebiet. Weitere Orte außerhalb sind auf Anfrage möglich." width="1140" height="937" loading="lazy" decoding="async">
+          <img src="assets/einsatzgebiet-region-v5.png" alt="Karte des Einsatzgebiets: Stadt Augsburg und die Landkreise Augsburg, Aichach-Friedberg und Landsberg am Lech. Weitere Orte auf Anfrage." width="1140" height="1140" loading="lazy" decoding="async">
           <figcaption>Geodaten: <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap-Mitwirkende</a></figcaption>
         </figure>
         <div class="area-copy">
           <p class="eyebrow">UNSER EINSATZGEBIET</p>
           <h2 id="area-heading">Augsburg &amp; Umgebung.</h2>
-          <p>Wir kommen zu dir – in Augsburg, im Landkreis und nach individueller Absprache auch darüber hinaus.</p>
+          <p>Wir kommen zu dir – in die Stadt Augsburg und die Landkreise Augsburg, Aichach-Friedberg und Landsberg am Lech. Weitere Orte sind nach Absprache möglich.</p>
           <div class="area-legend" aria-label="Kartenlegende">
             <span><i class="area-swatch main-area" aria-hidden="true"></i> Haupteinsatzgebiet</span>
             <span><i class="area-swatch other-area" aria-hidden="true"></i> Weitere Orte auf Anfrage</span>
@@ -135,6 +136,7 @@
             <h3>Du wohnst etwas weiter weg?</h3>
             <p>Frag uns gerne trotzdem an. Wir prüfen die Anfahrt zu deinem Wohnort individuell.</p>
             <a class="button button-primary" href="#termin">Termin für deinen Ort anfragen <span aria-hidden="true">→</span></a>
+            <p class="travel-note">Bei längeren Anfahrten kann eine Anfahrtspauschale hinzukommen, die wir vorab mit dir abstimmen.</p>
           </div>
         </div>
       </div>
@@ -172,7 +174,7 @@
                 <label>Name <span>*</span><input id="customer-name" name="name" autocomplete="name" required maxlength="100" placeholder="Vor- und Nachname"></label>
                 <label>Fahrzeugtyp <span>*</span><select id="car-type" name="vehicle" required>
                   <option value="" selected disabled>Bitte auswählen</option><option>Kleinwagen</option><option>Standardwagen</option><option>SUV</option><option>Transporter / Van / Pickup</option><option>Sonstiges</option></select></label>
-                <label>Ort / PLZ <span>*</span><input id="customer-town" name="town" autocomplete="address-level2" required maxlength="100" placeholder="PLZ und Ort eingeben"><small class="field-help">Auch Orte außerhalb des Landkreises sind willkommen.</small></label>
+                <label>Ort / PLZ <span>*</span><input id="customer-town" name="town" autocomplete="address-level2" required maxlength="100" placeholder="PLZ und Ort eingeben"><small class="field-help">Auch Orte außerhalb unseres Haupteinsatzgebiets sind willkommen.</small></label>
                 <label>Gewünschte Reinigung <span>*</span><select id="service" name="service" required>
                   <option value="" selected disabled>Bitte auswählen</option><option>Innenreinigung</option><option>Außenreinigung</option><option>Innen- und Außenreinigung</option><option>Individuell / noch offen</option></select></label>
                 <label class="full">Weitere Angaben <span class="optional">(optional)</span><textarea id="notes" name="notes" maxlength="700" rows="3" placeholder="Fahrzeugmodell, Verschmutzung, Besonderheiten …"></textarea></label>
@@ -231,4 +233,5 @@
   </footer>
 </body>
 </html>
+
 

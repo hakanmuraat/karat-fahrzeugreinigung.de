@@ -281,3 +281,12 @@ footer { background: #0c0d0e; padding-block: 30px 21px }
   .area-inquiry .button { width: 100%; }
   .photo-credit { display: block; float: none; padding-top: 5px; }
 }
+
+
+/* Dezenter Hinweis zu längeren Anfahrten */
+.area-inquiry .travel-note {
+  margin: 12px 0 0;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.5;
+}
