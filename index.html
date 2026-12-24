@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>KARAT | Mobile Autoaufbereitung in Augsburg</title>
-  <meta name="description" content="KARAT – mobile Innen- und Außenreinigung direkt bei dir vor Ort in Augsburg und Umgebung. Fahrzeugpflege ohne Aufwand. Wunsch­termin online anfragen.">
+  <meta name="description" content="KARAT – mobile Innen- und Außenreinigung direkt bei dir vor Ort in Augsburg und Umgebung. Weitere Orte auf Anfrage. Fahrzeugpflege ohne Aufwand. Wunsch­termin online anfragen.">
   <meta name="theme-color" content="#141516">
   <link rel="icon" href="assets/karat-logo.png">
   <link rel="stylesheet" href="styles.css">
@@ -20,7 +20,7 @@
       </a>
       <button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false" aria-label="Menü öffnen"><span></span><span></span><span></span></button>
       <nav class="menu" id="main-nav" aria-label="Hauptnavigation">
-        <a href="#leistungen">Leistungen</a><a href="#ablauf">Ablauf</a><a href="#ueber-uns">Über uns</a><a href="#kontakt">Kontakt</a>
+        <a href="#leistungen">Leistungen</a><a href="#ablauf">Ablauf</a><a href="#ueber-uns">Über uns</a><a href="#einsatzgebiet">Einsatzgebiet</a><a href="#kontakt">Kontakt</a>
         <a class="button button-primary nav-cta" href="#termin">Termin anfragen <span aria-hidden="true">→</span></a>
       </nav>
     </div>
@@ -44,7 +44,7 @@
           <div><i class="feature-mark" aria-hidden="true">✓</i><span>Direkt bei dir<br>vor Ort</span></div>
           <div><i class="feature-mark" aria-hidden="true">✓</i><span>Innen &amp;<br>außen</span></div>
           <div><i class="feature-mark" aria-hidden="true">✓</i><span>Sorgfältige<br>Handarbeit</span></div>
-          <div><i class="feature-mark" aria-hidden="true">✓</i><span>Augsburg &amp;<br>Umgebung</span></div>
+          <div><i class="feature-mark" aria-hidden="true">✓</i><a class="hero-area-link" href="#einsatzgebiet">Augsburg &amp; Umgebung<br><small>Weitere Orte auf Anfrage</small></a></div>
         </div>
       </div>
     </section>
@@ -57,7 +57,9 @@
           <p>Vom Alltagsauto bis zum stark verschmutzten Fahrzeug: Wir stimmen den Reinigungsumfang individuell mit dir ab.</p>
         </div>
         <div class="services-grid">
-          <article class="service-card">
+          <article class="service-card service-with-photo">
+            <img class="service-photo interior-photo" src="assets/innenreinigung.webp" alt="Handreinigung am Lenkrad und im Cockpit" loading="lazy" decoding="async">
+            <div class="service-content">
             <div class="service-heading"><span class="service-type">INNEN</span><h3>Innenraumreinigung</h3></div>
             <p>Ein sauberer Innenraum, bis ins Detail.</p>
             <ul class="check-list">
@@ -67,8 +69,11 @@
               <li>Polster- und Teppichreinigung, Nassreinigung nach Bedarf</li>
               <li>Tierhaar- und Fleckenentfernung nach Absprache</li>
             </ul>
+            </div>
           </article>
-          <article class="service-card">
+          <article class="service-card service-with-photo">
+            <img class="service-photo exterior-photo" src="assets/felgenreinigung.webp" alt="Felgenreinigung an einem eingeschäumten Fahrzeug" loading="lazy" decoding="async">
+            <div class="service-content">
             <div class="service-heading"><span class="service-type">AUSSEN</span><h3>Außenreinigung</h3></div>
             <p>Schonende Pflege für Lack, Felgen und Details.</p>
             <ul class="check-list">
@@ -78,6 +83,7 @@
               <li>Scheiben und äußere Details</li>
               <li>Handtrocknung, Glanz-Finish und Wachs nach Absprache</li>
             </ul>
+            </div>
           </article>
         </div>
         <p class="services-note">Der Umfang richtet sich nach Fahrzeuggröße, Zustand und gewünschter Reinigung. Du erhältst vor dem Termin eine individuelle Einschätzung.</p>
@@ -100,7 +106,7 @@
 
     <section class="section about" id="ueber-uns">
       <div class="container about-grid">
-        <div class="about-brand"><img src="assets/karat-logo.png" alt="KARAT – Mobile Autoaufbereitung" width="320" height="320" loading="lazy"></div>
+        <div class="about-photo"><img src="assets/innenraum.webp" alt="Gepflegter, sauberer Fahrzeuginnenraum" loading="lazy" decoding="async"></div>
         <div>
           <p class="eyebrow">ÜBER KARAT</p>
           <h2>Sauberkeit, die zu deinem Alltag passt.</h2>
@@ -111,12 +117,35 @@
       </div>
     </section>
 
+    <section class="section service-area" id="einsatzgebiet" aria-labelledby="area-heading">
+      <div class="container area-grid">
+        <figure class="area-map">
+          <img src="assets/einsatzgebiet-augsburg.png" alt="Karte mit den Grenzen von Stadt und Landkreis Augsburg als Haupteinsatzgebiet. Weitere Orte außerhalb sind auf Anfrage möglich." width="1140" height="937" loading="lazy" decoding="async">
+          <figcaption>Geodaten: <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap-Mitwirkende</a></figcaption>
+        </figure>
+        <div class="area-copy">
+          <p class="eyebrow">UNSER EINSATZGEBIET</p>
+          <h2 id="area-heading">Augsburg &amp; Umgebung.</h2>
+          <p>Wir kommen zu dir – in Augsburg, im Landkreis und nach individueller Absprache auch darüber hinaus.</p>
+          <div class="area-legend" aria-label="Kartenlegende">
+            <span><i class="area-swatch main-area" aria-hidden="true"></i> Haupteinsatzgebiet</span>
+            <span><i class="area-swatch other-area" aria-hidden="true"></i> Weitere Orte auf Anfrage</span>
+          </div>
+          <div class="area-inquiry">
+            <h3>Du wohnst etwas weiter weg?</h3>
+            <p>Frag uns gerne trotzdem an. Wir prüfen die Anfahrt zu deinem Wohnort individuell.</p>
+            <a class="button button-primary" href="#termin">Termin für deinen Ort anfragen <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section class="section booking" id="termin">
       <div class="container">
         <div class="section-heading">
           <p class="eyebrow">TERMINVEREINBARUNG</p>
           <h2>Wann passt es dir?</h2>
-          <p>Frag einen Termin ganz unkompliziert an. Wir bestätigen dir persönlich, ob dein Wunschzeitpunkt und Einsatzort möglich sind.</p>
+          <p>Frag einen Termin ganz unkompliziert an – auch außerhalb von Augsburg. Wir bestätigen dir persönlich, ob dein Wunschzeitpunkt und Einsatzort möglich sind.</p>
         </div>
         <div class="booking-layout">
           <div class="booking-card">
@@ -143,7 +172,7 @@
                 <label>Name <span>*</span><input id="customer-name" name="name" autocomplete="name" required maxlength="100" placeholder="Vor- und Nachname"></label>
                 <label>Fahrzeugtyp <span>*</span><select id="car-type" name="vehicle" required>
                   <option value="" selected disabled>Bitte auswählen</option><option>Kleinwagen</option><option>Standardwagen</option><option>SUV</option><option>Transporter / Van / Pickup</option><option>Sonstiges</option></select></label>
-                <label>Ort / PLZ <span>*</span><input id="customer-town" name="town" autocomplete="address-level2" required maxlength="100" placeholder="z. B. 86150 Augsburg"></label>
+                <label>Ort / PLZ <span>*</span><input id="customer-town" name="town" autocomplete="address-level2" required maxlength="100" placeholder="PLZ und Ort eingeben"><small class="field-help">Auch Orte außerhalb des Landkreises sind willkommen.</small></label>
                 <label>Gewünschte Reinigung <span>*</span><select id="service" name="service" required>
                   <option value="" selected disabled>Bitte auswählen</option><option>Innenreinigung</option><option>Außenreinigung</option><option>Innen- und Außenreinigung</option><option>Individuell / noch offen</option></select></label>
                 <label class="full">Weitere Angaben <span class="optional">(optional)</span><textarea id="notes" name="notes" maxlength="700" rows="3" placeholder="Fahrzeugmodell, Verschmutzung, Besonderheiten …"></textarea></label>
@@ -198,7 +227,8 @@
       <div class="footer-brand"><img src="assets/karat-logo.png" width="65" height="65" alt="KARAT-Logo" loading="lazy"><div><strong>KARAT</strong><p>Mobile Autoaufbereitung · Augsburg</p></div></div>
       <div class="footer-links"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="https://instagram.com/karat.autopflege" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://www.tiktok.com/@karat.autopflege" target="_blank" rel="noopener noreferrer">TikTok</a></div>
     </div>
-    <div class="container copyright">© <span id="year">2026</span> KARAT · Fahrzeugpflege ohne Aufwand.</div>
+    <div class="container copyright">© <span id="year">2026</span> KARAT · Fahrzeugpflege ohne Aufwand. <span class="photo-credit">Fotos: Symbolbilder (Pexels, Unsplash).</span></div>
   </footer>
 </body>
 </html>
+

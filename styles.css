@@ -37,7 +37,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .button span { font-size: 19px; line-height: 1; font-weight: 400 }
 .nav-cta { min-height: 42px; margin-left: 8px; padding: 10px 17px }
 .hero { position: relative; background: #101112; overflow: hidden; border-bottom: 1px solid var(--line); min-height: 590px }
-.hero-picture { position: absolute; inset: 0; background: linear-gradient(90deg,#101112 0%,#101112f5 15%,#101112cc 35%,#10111240 58%,#10111200 100%),linear-gradient(0deg,#101112 0%,transparent 35%),url("assets/hero.webp") 70% 50% / cover no-repeat }
+.hero-picture { position: absolute; inset: 0; background: linear-gradient(90deg,#101112 0%,#101112f5 15%,#101112cc 35%,#10111240 58%,#10111200 100%),linear-gradient(0deg,#101112 0%,transparent 35%),url("assets/aussenreinigung.webp") right 42% / 64% auto no-repeat }
 .hero-inner { position: relative; display: flex; flex-direction: column; justify-content: center; min-height: 590px; padding-block: 70px 28px }
 .hero-copy { max-width: 630px }
 .eyebrow { margin: 0 0 13px; font-size: 11px; font-weight: 650; color: var(--champagne); letter-spacing: .23em; line-height: 1.5 }
@@ -188,7 +188,7 @@ footer { background: #0c0d0e; padding-block: 30px 21px }
   .menu .button { margin-top: 12px }
   .hero { min-height: 0 }
   .hero-inner { min-height: unset; padding-block: 72px 22px }
-  .hero-picture { background-image: linear-gradient(90deg,#101112ed 0%,#101112a6 28%,#10111239 100%),linear-gradient(0deg,#101112 0%,#1011129d 25%,#10111238 58%,#10111200 100%),url("assets/hero.webp"); background-position: center,center,66% center }
+  .hero-picture { background-image: linear-gradient(90deg,#101112ed 0%,#101112a6 28%,#10111239 100%),linear-gradient(0deg,#101112 0%,#1011129d 25%,#10111238 58%,#10111200 100%),url("assets/aussenreinigung.webp"); background-position: center,center,66% center; background-size: cover,cover,cover }
   .hero h1 { font-size: clamp(39px, 10.1vw, 60px) }
   .hero-description { max-width: 390px; margin-top: 18px }
   .hero-benefits { grid-template-columns: 1fr 1fr; gap: 17px 8px; margin-top: 42px; padding-top: 19px }
@@ -222,3 +222,62 @@ footer { background: #0c0d0e; padding-block: 30px 21px }
   .hero-actions .button { padding-inline: 12px }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto } * { transition: none!important } }
+
+
+/* Fotografien und Einsatzgebiet */
+.hero-picture {
+  background-image: linear-gradient(90deg,#101112 0%,#101112 22%,#101112e8 36%,#10111264 62%,#10111215 100%),linear-gradient(0deg,#101112 0%,transparent 34%),url("assets/aussenreinigung.webp");
+}
+.hero-area-link { font-weight: 500; }
+.hero-area-link small { color: var(--champagne-light); font-size: 11px; }
+.hero-area-link:hover { text-decoration: underline; }
+.hero-benefits { max-width: 805px; grid-template-columns: repeat(3,minmax(0,1fr)) minmax(0,1.35fr); }
+.service-with-photo { overflow: hidden; padding: 0; }
+.service-photo { width: 100%; height: 245px; object-fit: cover; filter: saturate(.83) brightness(.89); border-bottom: 1px solid var(--line); }
+.interior-photo { object-position: 50% 27%; }
+.exterior-photo { object-position: 50% 46%; }
+.service-content { padding: 27px 32px 30px; }
+.about-photo { overflow: hidden; border-radius: var(--radius); border: 1px solid var(--line); }
+.about-photo img { width: 100%; height: 350px; object-fit: cover; object-position: center 43%; filter: saturate(.8) brightness(.93); }
+.service-area { background: linear-gradient(125deg,#151617,#101112); }
+.area-grid { display: grid; grid-template-columns: minmax(0,1.03fr) minmax(0,1fr); align-items: center; gap: clamp(32px,5vw,70px); }
+.area-map { margin: 0; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; background: #191b1d; }
+.area-map img { display: block; width: 100%; height: auto; }
+.area-map figcaption { font-size: 11px; padding: 8px 14px; color: var(--muted-2); text-align: right; border-top: 1px solid #ffffff0f; }
+.area-map figcaption a:hover { color: var(--champagne-light); text-decoration: underline; }
+.area-copy > p:not(.eyebrow) { color: var(--muted); margin: 14px 0 20px; font-size: 16px; }
+.area-legend { display: flex; flex-wrap: wrap; gap: 12px 21px; margin: 0 0 24px; color: var(--muted); font-size: 13px; }
+.area-legend span { display: inline-flex; gap: 9px; align-items: center; }
+.area-swatch { display: inline-block; width: 16px; height: 12px; border-radius: 2px; border: 1px solid #bca27b; background: #665948; }
+.other-area { background: #191b1d; border: 1px solid #81807b; }
+.area-inquiry { padding: 22px 24px; border: 1px solid #7a6950; border-left: 3px solid var(--champagne); border-radius: 7px; background: linear-gradient(125deg,#27231f,#1c1e20); }
+.area-inquiry h3 { font-size: 22px; color: var(--champagne-light); margin-bottom: 8px; }
+.area-inquiry p { color: var(--muted); font-size: 15px; margin: 0 0 16px; }
+.field-help { font-size: 11px; line-height: 1.4; color: var(--muted); font-weight: 400; }
+.photo-credit { float: right; }
+@media (max-width: 1050px) and (min-width: 701px) {
+  .menu { gap: 14px; }
+  .menu > a:not(.button) { font-size: 12px; }
+  .nav { gap: 15px; }
+}
+@media (max-width: 830px) {
+  .menu-toggle { display: block; }
+  .menu { display: none; position: absolute; top: 74px; left: 0; right: 0; background: #18191a; padding: 18px 16px; border-bottom: 1px solid var(--line); flex-direction: column; align-items: stretch; gap: 0; }
+  .menu.open { display: flex; }
+  .menu > a:not(.button) { padding: 13px 10px; border-bottom: 1px solid #ffffff12; font-size: 15px; }
+  .menu .button { margin-top: 12px; }
+}
+@media (max-width: 700px) {
+  .menu { top: 68px; }
+  .hero-picture { background-image: linear-gradient(90deg,#101112ed 0%,#101112a6 28%,#10111239 100%),linear-gradient(0deg,#101112 0%,#1011129d 25%,#10111238 58%,#10111200 100%),url("assets/aussenreinigung.webp"); }
+  .hero-benefits { grid-template-columns: 1fr 1fr; }
+  .service-with-photo { padding: 0; }
+  .service-photo { height: 205px; }
+  .service-content { padding: 23px; }
+  .about-photo img { height: 280px; }
+  .area-grid { grid-template-columns: 1fr; gap: 22px; }
+  .area-copy { grid-row: 1; }
+  .area-inquiry { padding: 18px; }
+  .area-inquiry .button { width: 100%; }
+  .photo-credit { display: block; float: none; padding-top: 5px; }
+}
