@@ -234,3 +234,60 @@ function initCalendar() {
 
 
 
+
+// Package prices: introductory offer on package prices only.
+const pricing = document.querySelector(".packages");
+if (pricing) {
+  const packagePrices = {
+    "Kleinwagen": {basis:129, intensiv:189, premium:239},
+    "Standardwagen": {basis:149, intensiv:219, premium:269},
+    "SUV": {basis:169, intensiv:249, premium:309},
+    "Transporter / Van / Pickup": {basis:199, intensiv:279, premium:349}
+  };
+  const labels = {basis:"Basis-Paket", intensiv:"Intensiv-Paket", premium:"Premium-Paket"};
+  const euros = new Intl.NumberFormat("de-DE", {style:"currency", currency:"EUR"});
+  const radios = Array.from(pricing.querySelectorAll('input[name="price-vehicle"]'));
+  const cards = Array.from(pricing.querySelectorAll("[data-package]"));
+  const carField = document.getElementById("car-type");
+  const serviceField = document.getElementById("service");
+  const bookingPrice = document.getElementById("booking-price");
+  const selectedSize = () => radios.find(r => r.checked)?.value || "Kleinwagen";
+  const discount = regular => Math.round(regular * 90) / 100;
+  const format = value => euros.format(value);
+  function updatePackageCards() {
+    const size = selectedSize();
+    cards.forEach(card => {
+      const regular = packagePrices[size][card.dataset.package];
+      card.querySelector("[data-original]").textContent = format(regular);
+      card.querySelector("[data-sale]").textContent = format(discount(regular));
+      card.querySelector("[data-price-vehicle]").textContent = size;
+    });
+  }
+  function updateBookingPrice() {
+    const size = carField.value;
+    const key = Object.keys(labels).find(key => labels[key] === serviceField.value);
+    const regular = packagePrices[size]?.[key];
+    bookingPrice.hidden = !regular;
+    bookingPrice.replaceChildren();
+    if (!regular) return;
+    bookingPrice.append(document.createTextNode("Eröffnungsangebot · " + labels[key] + ": "));
+    const sale = document.createElement("strong");
+    sale.textContent = format(discount(regular));
+    const old = document.createElement("s");
+    old.textContent = format(regular);
+    const note = document.createElement("small");
+    note.textContent = "Paketpreis bei normaler Verschmutzung. Eventuelle Zusatzkosten stimmen wir vorab mit dir ab.";
+    bookingPrice.append(sale, old, note);
+  }
+  radios.forEach(radio => radio.addEventListener("change", updatePackageCards));
+  pricing.querySelectorAll("[data-select-package]").forEach(link => link.addEventListener("click", () => {
+    // The existing Zoho fields receive both selections without any integration changes.
+    carField.value = selectedSize();
+    serviceField.value = labels[link.dataset.selectPackage];
+    updateBookingPrice();
+  }));
+  [carField, serviceField].forEach(field => field.addEventListener("change", updateBookingPrice));
+  form.addEventListener("reset", () => window.requestAnimationFrame(updateBookingPrice));
+  updatePackageCards();
+  updateBookingPrice();
+}

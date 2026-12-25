@@ -9,8 +9,8 @@
   <link rel="icon" href="/karat-ka-v8.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="/karat-ka-v8.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=8">
-  <link rel="stylesheet" href="styles.css?v=8">
-  <script src="script.js?v=8" defer></script>
+  <link rel="stylesheet" href="styles.css?v=9">
+  <script src="script.js?v=9" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Zum Inhalt</a>
@@ -22,7 +22,7 @@
       </a>
       <button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false" aria-label="Menü öffnen"><span></span><span></span><span></span></button>
       <nav class="menu" id="main-nav" aria-label="Hauptnavigation">
-        <a href="#leistungen">Leistungen</a><a href="#ablauf">Ablauf</a><a href="#ueber-uns">Über uns</a><a href="#einsatzgebiet">Einsatzgebiet</a><a href="#kontakt">Kontakt</a>
+        <a href="#pakete">Pakete &amp; Preise</a><a href="#leistungen">Leistungen</a><a href="#ablauf">Ablauf</a><a href="#ueber-uns">Über uns</a><a href="#einsatzgebiet">Einsatzgebiet</a><a href="#kontakt">Kontakt</a>
         <a class="button button-primary nav-cta" href="#termin">Termin anfragen <span aria-hidden="true">→</span></a>
       </nav>
     </div>
@@ -38,8 +38,9 @@
           <p class="hero-description">Gründliche Innen- und Außenreinigung direkt bei dir vor Ort. Wir kommen zu deinem Fahrzeug – du kannst dich um deinen Alltag kümmern.</p>
           <div class="hero-actions">
             <a class="button button-primary" href="#termin">Termin anfragen <span aria-hidden="true">→</span></a>
-            <a class="button button-outline" href="#leistungen">Unsere Leistungen</a>
+            <a class="button button-outline" href="#pakete">Pakete &amp; Preise ansehen</a>
           </div>
+          <div class="hero-offer"><a href="#pakete"><span class="hero-discount">−10 %</span><span>Eröffnungsangebot auf alle Pakete <span aria-hidden="true">→</span></span></a></div>
           <p class="launch"><span aria-hidden="true"></span> Service-Start: 01. Februar 2027</p>
         </div>
         <div class="hero-benefits">
@@ -47,6 +48,108 @@
           <div><i class="feature-mark" aria-hidden="true">✓</i><span>Innen &amp;<br>außen</span></div>
           <div><i class="feature-mark" aria-hidden="true">✓</i><span>Sorgfältige<br>Handarbeit</span></div>
           <div><i class="feature-mark" aria-hidden="true">✓</i><a class="hero-area-link" href="#einsatzgebiet">Augsburg &amp; Umgebung<br><small>Weitere Orte auf Anfrage</small></a></div>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="section packages" id="pakete" aria-labelledby="packages-heading">
+      <div class="container">
+        <div class="section-heading centered">
+          <p class="eyebrow">PAKETE &amp; PREISE</p>
+          <h2 id="packages-heading">Dein Auto. Deine Pflege.</h2>
+          <p>Alle Pakete beinhalten eine Innen- und Außenreinigung direkt bei dir vor Ort.</p>
+        </div>
+        <div class="opening-offer">
+          <div class="offer-copy"><span class="offer-label">ERÖFFNUNGSANGEBOT</span><strong>10 % auf alle drei Pakete</strong><span>Profitiere zu unserem Service-Start am 01.02.2027.</span></div>
+          <span class="offer-number" aria-hidden="true">−10<span>%</span></span>
+        </div>
+        <fieldset class="vehicle-selector">
+          <legend>Welche Fahrzeuggröße hast du?</legend>
+          <div class="vehicle-options">
+            <label><input type="radio" name="price-vehicle" value="Kleinwagen" checked><span>Kleinwagen<small>z. B. Polo, Corsa</small></span></label>
+            <label><input type="radio" name="price-vehicle" value="Standardwagen"><span>Standardwagen<small>z. B. Golf, 3er BMW</small></span></label>
+            <label><input type="radio" name="price-vehicle" value="SUV"><span>SUV<small>z. B. Tiguan, X3</small></span></label>
+            <label><input type="radio" name="price-vehicle" value="Transporter / Van / Pickup"><span>Van / Pickup / Transporter<small>z. B. V-Klasse, Ranger</small></span></label>
+          </div>
+        </fieldset>
+        <div class="package-grid">
+          <article class="package-card" data-package="basis">
+            <div class="package-top">
+              <h3>Basis</h3>
+            </div>
+            <p class="package-description">Für regelmäßig gepflegte Fahrzeuge.</p>
+            <div class="package-price" aria-live="polite">
+              <div class="package-original"><span>Regulär</span> <s data-original>129,00 €</s> <span class="discount-tag">−10 %</span></div>
+              <div class="package-price-line"><span data-sale>116,10 €</span></div>
+              <span class="price-vehicle" data-price-vehicle>Kleinwagen</span>
+            </div>
+            <a class="button button-outline package-cta" href="#termin" data-select-package="basis">Basis anfragen <span aria-hidden="true">→</span></a>
+            <div class="package-includes">
+              <h4>Innen- und Außenreinigung</h4>
+              
+              <ul class="check-list"><li>Vorwäsche mit Schaum, Insektenentfernung und schonende Handwäsche</li><li>Felgen- und Reifenreinigung, Handtrocknung</li><li>Innenraum und Kofferraum gründlich aussaugen</li><li>Fußmatten und Polsteroberflächen reinigen</li><li>Cockpit und Einstiegsleisten reinigen</li><li>Scheiben- und Spiegelreinigung</li></ul>
+            </div>
+          </article>
+          <article class="package-card package-featured" data-package="intensiv">
+            <div class="package-top">
+              <h3>Intensiv</h3><span class="package-recommendation">Unsere Empfehlung</span>
+            </div>
+            <p class="package-description">Tiefenreinigung und zusätzlicher Lackschutz.</p>
+            <div class="package-price" aria-live="polite">
+              <div class="package-original"><span>Regulär</span> <s data-original>189,00 €</s> <span class="discount-tag">−10 %</span></div>
+              <div class="package-price-line"><span data-sale>170,10 €</span></div>
+              <span class="price-vehicle" data-price-vehicle>Kleinwagen</span>
+            </div>
+            <a class="button button-primary package-cta" href="#termin" data-select-package="intensiv">Intensiv anfragen <span aria-hidden="true">→</span></a>
+            <div class="package-includes">
+              <h4>Alles aus dem Basis-Paket</h4>
+              <p class="package-plus">Zusätzlich enthalten:</p>
+              <ul class="check-list"><li>Nasssaugen / Polstertiefenreinigung</li><li>Detailreinigung von Lüftungsschlitzen und Zwischenräumen</li><li>Geruchsneutralisierung</li><li>Wachsversiegelung</li></ul>
+            </div>
+          </article>
+          <article class="package-card" data-package="premium">
+            <div class="package-top">
+              <h3>Premium</h3>
+            </div>
+            <p class="package-description">Für eine besonders umfassende Fahrzeugpflege.</p>
+            <div class="package-price" aria-live="polite">
+              <div class="package-original"><span>Regulär</span> <s data-original>239,00 €</s> <span class="discount-tag">−10 %</span></div>
+              <div class="package-price-line"><span data-sale>215,10 €</span></div>
+              <span class="price-vehicle" data-price-vehicle>Kleinwagen</span>
+            </div>
+            <a class="button button-outline package-cta" href="#termin" data-select-package="premium">Premium anfragen <span aria-hidden="true">→</span></a>
+            <div class="package-includes">
+              <h4>Alles aus dem Intensiv-Paket</h4>
+              <p class="package-plus">Zusätzlich enthalten:</p>
+              <ul class="check-list"><li>Intensive Kunststoffpflege innen</li><li>Lederreinigung und Lederpflege, sofern vorhanden</li><li>Kunststoffpflege außen</li><li>Reifenglanz</li><li>Gummidichtungspflege</li></ul>
+            </div>
+          </article>
+        </div>
+        <p class="price-note">Paketpreise für normale Verschmutzung. Bei sehr großen Fahrzeugen, starken Verschmutzungen oder längerer Anfahrt stimmen wir mögliche Mehrkosten vorab mit dir ab. Der Eröffnungsrabatt gilt für Paketpreise, nicht für Zusatzleistungen oder Anfahrt.</p>
+        <details class="all-prices">
+          <summary>Alle Fahrzeugpreise auf einen Blick</summary>
+          <div class="price-table-wrap" tabindex="0" role="region" aria-label="Preisvergleich für alle Fahrzeuggrößen">
+            <table class="price-table">
+              <thead><tr><th scope="col">Fahrzeuggröße</th><th scope="col">Basis</th><th scope="col">Intensiv</th><th scope="col">Premium</th></tr></thead>
+              <tbody><tr><th scope="row">Kleinwagen</th><td><s>129,00 €</s><strong>116,10 €</strong></td><td><s>189,00 €</s><strong>170,10 €</strong></td><td><s>239,00 €</s><strong>215,10 €</strong></td></tr>
+<tr><th scope="row">Standardwagen</th><td><s>149,00 €</s><strong>134,10 €</strong></td><td><s>219,00 €</s><strong>197,10 €</strong></td><td><s>269,00 €</s><strong>242,10 €</strong></td></tr>
+<tr><th scope="row">SUV</th><td><s>169,00 €</s><strong>152,10 €</strong></td><td><s>249,00 €</s><strong>224,10 €</strong></td><td><s>309,00 €</s><strong>278,10 €</strong></td></tr>
+<tr><th scope="row">Van / Pickup / Transporter</th><td><s>199,00 €</s><strong>179,10 €</strong></td><td><s>279,00 €</s><strong>251,10 €</strong></td><td><s>349,00 €</s><strong>314,10 €</strong></td></tr></tbody>
+            </table>
+          </div>
+        </details>
+        <div class="extras">
+          <div class="extras-intro"><h3>Zusatzleistungen</h3><p>Für besondere Verschmutzungen und individuelle Wünsche.</p></div>
+          <ul class="extras-list">
+            <li><span>Tierhaarentfernung</span><strong>ab 25 €</strong></li>
+            <li><span>Intensive Fleckenentfernung</span><strong>ab 20 €</strong></li>
+            <li><span>Extreme Verschmutzungen</span><strong>ab 30 €</strong></li>
+            <li><span>Intensive Geruchsbehandlung bei Nikotin</span><strong>ab 35 €</strong></li>
+            <li><span>Dachhimmelreinigung (auf Anfrage)</span><strong>ab 35 €</strong></li>
+            <li><span>Wachsversiegelung zum Basis-Paket</span><strong>ab 25 €</strong></li>
+            <li><span>Polstertiefenreinigung zum Basis-Paket</span><strong>ab 49 €</strong></li>
+          </ul>
         </div>
       </div>
     </section>
@@ -68,7 +171,7 @@
               <li>Gründliches Aussaugen, Fußmatten und Kofferraum</li>
               <li>Cockpit, Kunststoffoberflächen und Einstiegsbereiche</li>
               <li>Scheiben und Spiegel</li>
-              <li>Polster- und Teppichreinigung, Nassreinigung nach Bedarf</li>
+              <li>Reinigung der Polsteroberflächen; Nassreinigung ab Intensiv</li>
               <li>Tierhaar- und Fleckenentfernung nach Absprache</li>
             </ul>
             </div>
@@ -80,15 +183,15 @@
             <p>Schonende Pflege für Lack, Felgen und Details.</p>
             <ul class="check-list">
               <li>Felgen- und Reifenreinigung</li>
-              <li>Vorwäsche und Entfernung grober Verschmutzungen</li>
+              <li>Vorwäsche mit Schaum und Insektenentfernung</li>
               <li>Schonende Handwäsche</li>
               <li>Scheiben und äußere Details</li>
-              <li>Handtrocknung, Glanz-Finish und Wachs nach Absprache</li>
+              <li>Handtrocknung, Wachs ab Intensiv und Reifenglanz bei Premium</li>
             </ul>
             </div>
           </article>
         </div>
-        <p class="services-note">Der Umfang richtet sich nach Fahrzeuggröße, Zustand und gewünschter Reinigung. Du erhältst vor dem Termin eine individuelle Einschätzung.</p>
+        <p class="services-note">Die Leistungen der einzelnen Pakete findest du in unserer <a class="text-link" href="#pakete">Paketübersicht</a>. Wir stimmen besondere Anforderungen vor dem Termin mit dir ab.</p>
       </div>
     </section>
 
@@ -183,9 +286,10 @@
                   <option value="" selected disabled>Bitte auswählen</option><option>Kleinwagen</option><option>Standardwagen</option><option>SUV</option><option>Transporter / Van / Pickup</option><option>Sonstiges</option></select></label>
                 <label>PLZ und Ort <span>*</span><input id="customer-town" name="SingleLine3" autocomplete="address-level2" required maxlength="100" placeholder="PLZ und Ort eingeben"><small class="field-help">Auch Orte außerhalb unseres Haupteinsatzgebiets sind willkommen.</small></label>
                 <label>Gewünschte Reinigung <span>*</span><select id="service" name="SingleLine5" required>
-                  <option value="" selected disabled>Bitte auswählen</option><option>Innenreinigung</option><option>Außenreinigung</option><option>Innen- und Außenreinigung</option><option>Individuell / noch offen</option></select></label>
+                  <option value="" selected disabled>Bitte auswählen</option><option>Basis-Paket</option><option>Intensiv-Paket</option><option>Premium-Paket</option><option>Innenreinigung (individuelle Anfrage)</option><option>Außenreinigung (individuelle Anfrage)</option><option>Individuell / noch offen</option></select></label>
                 <label class="full">Weitere Angaben <span class="optional">(optional)</span><textarea id="notes" name="MultiLine" maxlength="700" rows="3" placeholder="Fahrzeugmodell, Verschmutzung, Besonderheiten …"></textarea></label>
               </div>
+              <div id="booking-price" class="booking-price" aria-live="polite" hidden></div>
               <div class="selection-summary" id="selection-summary" aria-live="polite">Noch kein Wunschdatum und keine Uhrzeit gewählt.</div>
               <p class="form-message" id="form-message" role="status"></p>
               <div class="form-actions">
