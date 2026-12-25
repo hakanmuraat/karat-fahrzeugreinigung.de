@@ -4,7 +4,7 @@
 const CONFIG = {
   launch: "2027-02-01",
   monthsAhead: 12,
-  times: ["08:00", "10:00", "12:00", "14:00", "16:00", "18:00"],
+  times: ["08:00", "09:00", "10:00", "11:00", "12:00", "13:00", "14:00", "15:00", "16:00", "17:00", "18:00"],
   email: "info@karat-fahrzeugreinigung.de",
   whatsapp: "4917643686851"
 };
@@ -172,3 +172,4 @@ function initCalendar() {
   renderTimes();
   updateSummary();
 }
+
