@@ -4,9 +4,7 @@
 const CONFIG = {
   launch: "2027-02-01",
   monthsAhead: 12,
-  times: ["08:00", "09:00", "10:00", "11:00", "12:00", "13:00", "14:00", "15:00", "16:00", "17:00", "18:00"],
-  email: "info@karat-fahrzeugreinigung.de",
-  whatsapp: "4917643686851"
+  times: ["08:00", "09:00", "10:00", "11:00", "12:00", "13:00", "14:00", "15:00", "16:00", "17:00", "18:00"]
 };
 
 const toggle = document.querySelector(".menu-toggle");
@@ -38,6 +36,10 @@ function initCalendar() {
   const dateLabel = document.getElementById("selected-date-label");
   const summary = document.getElementById("selection-summary");
   const status = document.getElementById("form-message");
+  const appointment = document.getElementById("requested-appointment");
+  const submitButton = document.getElementById("request-submit");
+  const buttonContent = submitButton.innerHTML;
+  let sending = false;
   const dateFormat = new Intl.DateTimeFormat("de-DE", { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
   const monthFormat = new Intl.DateTimeFormat("de-DE", { month: "long", year: "numeric", timeZone: "UTC" });
   const berlinFormat = new Intl.DateTimeFormat("de-DE", {timeZone:"Europe/Berlin",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hourCycle:"h23"});
@@ -116,7 +118,9 @@ function initCalendar() {
     });
   }
   function updateSummary() {
-    status.textContent = "";
+    if (!sending) status.textContent = "";
+    appointment.value = chosenDate && chosenTime && validTime(chosenDate, chosenTime)
+      ? dateFormat.format(parseDate(chosenDate)) + ", " + chosenTime + " Uhr" : "";
     summary.textContent = chosenDate
       ? dateFormat.format(parseDate(chosenDate)) + (chosenTime ? " · " + chosenTime + " Uhr · Wunschtermin" : " · Bitte Uhrzeit wählen")
       : "Noch kein Wunschdatum und keine Uhrzeit gewählt.";
@@ -133,43 +137,52 @@ function initCalendar() {
   });
 
   form.addEventListener("submit", event => {
-    event.preventDefault();
-    if (!form.reportValidity()) return;
-    if (!chosenDate || !chosenTime || !validTime(chosenDate, chosenTime)) {
-      status.textContent = "Bitte wähle zuerst ein gültiges Datum und eine Wunschuhrzeit aus.";
-      if (chosenDate && !validDay(chosenDate)) { chosenDate = ""; chosenTime = ""; renderCalendar(); renderTimes(); }
+    if (sending || !form.reportValidity()) {
+      event.preventDefault();
       return;
     }
-    const name = document.getElementById("customer-name").value.trim();
-    const town = document.getElementById("customer-town").value.trim();
-    const vehicle = document.getElementById("car-type").value;
-    const service = document.getElementById("service").value;
-    const notes = document.getElementById("notes").value.trim();
-    if (!name || !town) { status.textContent = "Bitte gib deinen Namen und den Ort an."; return; }
-    const text = [
-      "Hallo KARAT,", "", "ich möchte gerne einen Termin für eine mobile Fahrzeugreinigung anfragen.", "",
-      "Wunschtermin: " + dateFormat.format(parseDate(chosenDate)) + ", " + chosenTime + " Uhr",
-      "Name: " + name,
-      "Fahrzeugtyp: " + vehicle,
-      "Ort / PLZ: " + town,
-      "Reinigung: " + service,
-      "Weitere Angaben: " + (notes || "Keine"), "",
-      "Bitte gebt mir eine Rückmeldung, ob der Termin möglich ist.", "", "Vielen Dank!"
-    ].join("\n");
-    if (event.submitter && event.submitter.value === "whatsapp") {
-      const url = "https://wa.me/" + CONFIG.whatsapp + "?text=" + encodeURIComponent(text);
-      status.textContent = "WhatsApp wird geöffnet. Bitte sende die vorbereitete Nachricht dort selbst ab.";
-      const link = document.createElement("a");
-      link.href = url; link.target = "_blank"; link.rel = "noopener noreferrer";
-      document.body.append(link); link.click(); link.remove();
-    } else {
-      status.textContent = "Dein E-Mail-Programm wird geöffnet. Bitte sende die vorbereitete Nachricht dort selbst ab.";
-      location.href = "mailto:" + CONFIG.email + "?subject=" + encodeURIComponent("KARAT Terminanfrage – " + chosenDate + " " + chosenTime) + "&body=" + encodeURIComponent(text);
+    if (!chosenDate || !chosenTime || !validTime(chosenDate, chosenTime)) {
+      event.preventDefault();
+      if (chosenDate && !validDay(chosenDate)) {
+        chosenDate = ""; chosenTime = ""; renderCalendar(); renderTimes(); updateSummary();
+      } else if (chosenDate && chosenTime && !validTime(chosenDate, chosenTime)) {
+        chosenTime = ""; renderTimes(); updateSummary();
+      }
+      appointment.value = "";
+      status.textContent = "Bitte wähle zuerst ein gültiges Datum und eine Wunschuhrzeit aus.";
+      return;
+    }
+    for (const id of ["customer-name", "customer-town", "customer-email", "customer-phone", "notes"]) {
+      const field = document.getElementById(id);
+      field.value = field.value.trim();
+    }
+    if (!form.reportValidity()) {
+      event.preventDefault();
+      status.textContent = "Bitte prüfe deine Pflichtangaben.";
+      return;
+    }
+    appointment.value = dateFormat.format(parseDate(chosenDate)) + ", " + chosenTime + " Uhr";
+    sending = true;
+    submitButton.disabled = true;
+    submitButton.textContent = "Anfrage wird gesendet …";
+    status.textContent = "Du wirst zur Rückmeldung von Zoho weitergeleitet.";
+    // The browser submits all named fields directly to the official Zoho Forms
+    // endpoint. Only Zoho's response can confirm successful receipt.
+  });
+
+  window.addEventListener("pageshow", event => {
+    if (event.persisted || sending) {
+      sending = false;
+      submitButton.disabled = false;
+      submitButton.innerHTML = buttonContent;
+      updateSummary();
     }
   });
+  submitButton.disabled = false;
 
   renderCalendar();
   renderTimes();
   updateSummary();
 }
+
 

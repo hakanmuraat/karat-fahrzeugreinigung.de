@@ -9,8 +9,8 @@
   <link rel="icon" href="/karat-tab-v6.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="/karat-tab-v6.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="styles.css?v=6">
-  <script src="script.js?v=6" defer></script>
+  <link rel="stylesheet" href="styles.css?v=7">
+  <script src="script.js?v=7" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Zum Inhalt</a>
@@ -170,23 +170,28 @@
               <div class="times" id="time-slots" role="group" aria-label="Wunschuhrzeit auswählen"></div>
               <p class="subtle">Die Uhrzeiten sind Vorschläge, keine live verfügbaren Termine.</p>
             </div>
-            <form id="request-form">
+            <form id="request-form" action="https://forms.zohopublic.eu/infokaratfahrze1/form/KARATTerminanfrage/formperma/emHWUvl06_KcRBrOxHNNXouFycQMlBdsyke8SbzUBqI/htmlRecords/submit" method="POST" accept-charset="UTF-8" enctype="multipart/form-data">
+              <input type="hidden" name="zf_referrer_name" value="">
+              <input type="hidden" name="zf_redirect_url" value="">
+              <input type="hidden" name="zc_gad" value="">
+              <input type="hidden" id="requested-appointment" name="SingleLine2" value="">
               <div class="form-grid">
-                <label>Name <span>*</span><input id="customer-name" name="name" autocomplete="name" required maxlength="100" placeholder="Vor- und Nachname"></label>
-                <label>Fahrzeugtyp <span>*</span><select id="car-type" name="vehicle" required>
+                <label>Name <span>*</span><input id="customer-name" name="SingleLine" autocomplete="name" required maxlength="100" placeholder="Vor- und Nachname"></label>
+                <label>E-Mail <span>*</span><input type="email" id="customer-email" name="Email" autocomplete="email" required maxlength="255" placeholder="Deine E-Mail-Adresse"></label>
+                <label>Telefon <span class="optional">(optional)</span><input type="tel" id="customer-phone" name="SingleLine1" autocomplete="tel" maxlength="50" placeholder="Deine Telefonnummer"></label>
+                <label>Fahrzeugtyp <span>*</span><select id="car-type" name="SingleLine4" required>
                   <option value="" selected disabled>Bitte auswählen</option><option>Kleinwagen</option><option>Standardwagen</option><option>SUV</option><option>Transporter / Van / Pickup</option><option>Sonstiges</option></select></label>
-                <label>Ort / PLZ <span>*</span><input id="customer-town" name="town" autocomplete="address-level2" required maxlength="100" placeholder="PLZ und Ort eingeben"><small class="field-help">Auch Orte außerhalb unseres Haupteinsatzgebiets sind willkommen.</small></label>
-                <label>Gewünschte Reinigung <span>*</span><select id="service" name="service" required>
+                <label>PLZ und Ort <span>*</span><input id="customer-town" name="SingleLine3" autocomplete="address-level2" required maxlength="100" placeholder="PLZ und Ort eingeben"><small class="field-help">Auch Orte außerhalb unseres Haupteinsatzgebiets sind willkommen.</small></label>
+                <label>Gewünschte Reinigung <span>*</span><select id="service" name="SingleLine5" required>
                   <option value="" selected disabled>Bitte auswählen</option><option>Innenreinigung</option><option>Außenreinigung</option><option>Innen- und Außenreinigung</option><option>Individuell / noch offen</option></select></label>
-                <label class="full">Weitere Angaben <span class="optional">(optional)</span><textarea id="notes" name="notes" maxlength="700" rows="3" placeholder="Fahrzeugmodell, Verschmutzung, Besonderheiten …"></textarea></label>
+                <label class="full">Weitere Angaben <span class="optional">(optional)</span><textarea id="notes" name="MultiLine" maxlength="700" rows="3" placeholder="Fahrzeugmodell, Verschmutzung, Besonderheiten …"></textarea></label>
               </div>
               <div class="selection-summary" id="selection-summary" aria-live="polite">Noch kein Wunschdatum und keine Uhrzeit gewählt.</div>
               <p class="form-message" id="form-message" role="status"></p>
               <div class="form-actions">
-                <button type="submit" class="button button-primary" name="channel" value="email">Per E-Mail anfragen <span aria-hidden="true">→</span></button>
-                <button type="submit" class="button button-outline" name="channel" value="whatsapp">Per WhatsApp anfragen</button>
+                <button type="submit" class="button button-primary" id="request-submit" disabled>Terminanfrage senden <span aria-hidden="true">→</span></button>
               </div>
-              <p class="subtle privacy-note">KARAT erhält deine Angaben erst, wenn du die Nachricht versendest. Beim Öffnen werden die Angaben an dein E-Mail-Programm oder an WhatsApp übergeben. <a href="datenschutz.html">Datenschutz</a>.</p>
+              <p class="subtle privacy-note">Deine Angaben werden beim Absenden über Zoho an KARAT übermittelt. Du erhältst eine Eingangsbestätigung per E-Mail. Dein Termin ist erst nach unserer persönlichen Bestätigung verbindlich. <a href="datenschutz.html">Datenschutz</a>.</p>
               <noscript><p>Für die Kalenderauswahl ist JavaScript erforderlich. Du kannst uns alternativ direkt per WhatsApp oder E-Mail kontaktieren.</p></noscript>
             </form>
           </div>
@@ -234,6 +239,7 @@
   </footer>
 </body>
 </html>
+
 
 
 

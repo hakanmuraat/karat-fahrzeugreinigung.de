@@ -123,6 +123,7 @@ h2 { font-size: clamp(30px, 3.5vw, 45px); letter-spacing: -.042em; font-weight: 
 .form-message:not(:empty) { margin-top: 10px }
 .form-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 15px }
 .form-actions .button { flex: 1 1 190px }
+.form-actions .button:disabled { opacity: .65; cursor: default; transform: none }
 .privacy-note a { color: var(--champagne); text-decoration: underline }
 .booking-aside { display: flex; flex-direction: column; gap: 16px }
 .direct-card { background: linear-gradient(130deg,#29251f,#1e1f20 88%); border-color: #7a6950 }
@@ -294,3 +295,4 @@ footer { background: #0c0d0e; padding-block: 30px 21px }
 
 /* Stündliche Wunschtermin-Auswahl, Desktop vier Spalten */
 @media (min-width: 760px) { .times { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+
