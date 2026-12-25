@@ -39,7 +39,12 @@ function initCalendar() {
   const appointment = document.getElementById("requested-appointment");
   const submitButton = document.getElementById("request-submit");
   const buttonContent = submitButton.innerHTML;
+  const responsePanel = document.getElementById("request-response");
+  const responseFrame = document.getElementById("response-frame");
+  const responseHint = document.getElementById("response-hint");
+  const againButton = document.getElementById("request-again");
   let sending = false;
+  let responseTimer;
   const dateFormat = new Intl.DateTimeFormat("de-DE", { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
   const monthFormat = new Intl.DateTimeFormat("de-DE", { month: "long", year: "numeric", timeZone: "UTC" });
   const berlinFormat = new Intl.DateTimeFormat("de-DE", {timeZone:"Europe/Berlin",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hourCycle:"h23"});
@@ -165,14 +170,56 @@ function initCalendar() {
     sending = true;
     submitButton.disabled = true;
     submitButton.textContent = "Anfrage wird gesendet …";
-    status.textContent = "Du wirst zur Rückmeldung von Zoho weitergeleitet.";
-    // The browser submits all named fields directly to the official Zoho Forms
-    // endpoint. Only Zoho's response can confirm successful receipt.
+    status.textContent = "";
+    responsePanel.hidden = false;
+    againButton.hidden = true;
+    responseHint.textContent = "Deine Anfrage wird übermittelt. Bitte warte auf die Rückmeldung.";
+    // Submit natively into the visible frame, keeping the KARAT page open.
+    // The frame shows Zoho's actual response, including possible errors.
+    // No success message is generated from a frame load event.
+    form.target = responseFrame.name;
+    responseTimer = window.setTimeout(() => {
+      if (!sending) return;
+      responseHint.textContent = "Noch keine sichtbare Bestätigung? Bitte prüfe dein E-Mail-Postfach.";
+      submitButton.textContent = "Rückmeldung ausstehend";
+      againButton.hidden = false;
+    }, 15000);
+    window.requestAnimationFrame(() => responsePanel.scrollIntoView({block: "nearest", behavior: "smooth"}));
+  });
+
+  responseFrame.addEventListener("load", () => {
+    if (!sending) return;
+    try {
+      // Ignore the initial empty document, if its load races with submission.
+      if (responseFrame.contentWindow.location.href === "about:blank") return;
+    } catch (error) {
+      // A cross-origin document cannot be inspected by the parent.
+      // This only means that there may be a response, not that it succeeded.
+    }
+    window.clearTimeout(responseTimer);
+    responseHint.textContent = "Bitte beachte die Rückmeldung im Feld.";
+    submitButton.textContent = "Rückmeldung unten";
+    againButton.hidden = false;
+  });
+
+  againButton.addEventListener("click", () => {
+    window.clearTimeout(responseTimer);
+    sending = false;
+    responsePanel.hidden = true;
+    againButton.hidden = true;
+    responseFrame.src = "about:blank";
+    form.removeAttribute("target");
+    form.reset();
+    chosenDate = ""; chosenTime = "";
+    submitButton.disabled = false;
+    submitButton.innerHTML = buttonContent;
+    renderCalendar(); renderTimes(); updateSummary();
+    document.getElementById("customer-name").focus();
   });
 
   window.addEventListener("pageshow", event => {
-    if (event.persisted || sending) {
-      sending = false;
+    // Restore the button only when no request is pending.
+    if (event.persisted && !sending) {
       submitButton.disabled = false;
       submitButton.innerHTML = buttonContent;
       updateSummary();
@@ -184,5 +231,6 @@ function initCalendar() {
   renderTimes();
   updateSummary();
 }
+
 
 

@@ -6,11 +6,11 @@
   <title>KARAT | Mobile Autoaufbereitung in Augsburg</title>
   <meta name="description" content="KARAT – mobile Innen- und Außenreinigung direkt bei dir vor Ort in Augsburg und Umgebung. Weitere Orte auf Anfrage. Fahrzeugpflege ohne Aufwand. Wunsch­termin online anfragen.">
   <meta name="theme-color" content="#141516">
-  <link rel="icon" href="/karat-tab-v6.ico" sizes="any">
-  <link rel="icon" type="image/png" sizes="32x32" href="/karat-tab-v6.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="styles.css?v=7">
-  <script src="script.js?v=7" defer></script>
+  <link rel="icon" href="/karat-ka-v8.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/karat-ka-v8.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=8">
+  <link rel="stylesheet" href="styles.css?v=8">
+  <script src="script.js?v=8" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Zum Inhalt</a>
@@ -192,6 +192,13 @@
                 <button type="submit" class="button button-primary" id="request-submit" disabled>Terminanfrage senden <span aria-hidden="true">→</span></button>
               </div>
               <p class="subtle privacy-note">Deine Angaben werden beim Absenden über Zoho an KARAT übermittelt. Du erhältst eine Eingangsbestätigung per E-Mail. Dein Termin ist erst nach unserer persönlichen Bestätigung verbindlich. <a href="datenschutz.html">Datenschutz</a>.</p>
+              <div id="request-response" class="request-response" hidden aria-labelledby="response-heading">
+                <h3 id="response-heading">Rückmeldung zu deiner Anfrage</h3>
+                <p id="response-hint" class="subtle" aria-live="polite">Die Bestätigung erscheint hier, sobald Zoho geantwortet hat.</p>
+                <iframe id="response-frame" name="karat-request-response" title="Rückmeldung von Zoho Forms zur Terminanfrage" sandbox="allow-forms allow-scripts allow-same-origin" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                <p class="subtle">Falls keine Bestätigung erscheint, prüfe bitte dein E-Mail-Postfach (auch den Spam-Ordner) oder <a href="mailto:info@karat-fahrzeugreinigung.de">kontaktiere uns</a>. Bitte sende dieselbe Anfrage nicht doppelt.</p>
+                <button type="button" class="button button-outline" id="request-again" hidden>Weitere Anfrage vorbereiten</button>
+              </div>
               <noscript><p>Für die Kalenderauswahl ist JavaScript erforderlich. Du kannst uns alternativ direkt per WhatsApp oder E-Mail kontaktieren.</p></noscript>
             </form>
           </div>
@@ -239,6 +246,7 @@
   </footer>
 </body>
 </html>
+
 
 
 
